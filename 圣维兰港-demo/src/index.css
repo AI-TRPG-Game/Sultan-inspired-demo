@@ -1,0 +1,88 @@
+/* ============================================================
+   圣维兰港 · 夜色主题（Noir Urban Fantasy）
+   基调：湿冷夜色 / 雨雾 / 档案纸质感 / 衬线标题
+   ============================================================ */
+:root {
+  /* 背景层级 */
+  --bg-deep: #0a0e14;        /* 最底背景（近黑的蓝灰） */
+  --bg-panel: #111823;       /* 面板底 */
+  --bg-panel-soft: #0d141d;  /* 更暗的次级面板 */
+  --bg-elevated: #17202e;    /* 抬升层（悬浮卡、下拉） */
+
+  /* 描边 */
+  --border-dim: #1e2b3c;     /* 常规弱描边 */
+  --border-mid: #2b3d52;
+
+  /* 文字 */
+  --text-main: #c8d3de;
+  --text-dim: #748596;
+  --text-bright: #edf2f7;
+
+  /* 强调色 */
+  --accent-teal: #56cccc;    /* 青色：主线/可交互 */
+  --accent-amber: #d9a24a;   /* 琥珀：资金/公众/警示暖调 */
+  --accent-violet: #9d7bd8;  /* 紫色：怪名/异常 */
+  --accent-red: #c25b46;     /* 危险/失败 */
+
+  /* 光效 */
+  --glow-teal: rgba(86, 204, 204, 0.35);
+  --glow-amber: rgba(217, 162, 74, 0.35);
+  --glow-violet: rgba(157, 123, 216, 0.35);
+
+  /* 字体：标题与叙事用衬线（宋体系），界面正文用黑体系 */
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'STSong', 'SimSun', serif;
+  --font-sans: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+
+  --shadow-panel: 0 6px 24px rgba(0, 0, 0, 0.55);
+  --radius: 6px;
+  --radius-lg: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse 120% 80% at 50% -10%, #101826 0%, var(--bg-deep) 60%),
+    var(--bg-deep);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden; /* 桌面骨架阶段：整页固定，面板内部滚动 */
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #223044;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text-bright);
+  margin: 0;
+}
